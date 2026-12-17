@@ -1,0 +1,248 @@
+.the-heading{
+    padding-top: 10px;
+    text-align: center;
+    background-color: royalblue;
+    color: white;
+    border-radius: 10px;
+    box-shadow: 1px 1px 40px rgb(154, 153, 153);
+}
+.the-heading p{
+    color:aliceblue;
+}
+.the-heading button{
+    color: white;
+    padding: 10px;
+    background-color:rgb(50, 84, 186);
+    border: rgba(243, 240, 240, 0.815) 1px solid;
+    border-radius: 20px;
+    cursor: pointer;
+    margin: 10px;
+    
+}
+
+h2{
+    color: royalblue;
+    padding-left: 15px;
+}
+.about-me{
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    margin-top: 20px;
+    background-color: white;
+    box-shadow: 1px 1px 10px  rgb(154, 153, 153);
+}
+.about-me .float p span{
+    color: royalblue;
+}
+
+
+
+
+
+.visit-my-github{
+    margin-bottom: 40px;
+}
+    
+
+.about-me img{
+    border-radius: 50%;
+    width: 200px;
+    padding: 20px;
+    margin-top: 50px;
+    box-sizing: border-box;
+}
+
+.float{
+    display: inline-block;
+}
+.float p{
+    padding-bottom: 30px;
+}
+.my-skills{
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    margin-top: 20px;
+    padding-bottom: 20px;
+    background-color: white;
+    box-shadow: 1px 1px 10px  rgb(154, 153, 153);
+}
+.my-skills .left-side{
+    margin-left: 20px;
+}
+.experience{
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    margin-top: 20px;
+    padding-bottom: 20px;
+    background-color: white;
+    box-shadow: 1px 1px 10px  rgb(154, 153, 153);
+}
+.experience .box-1 p span{
+    color: royalblue;
+}
+.experience .box-2 p span{
+    color: royalblue;
+}
+
+    
+
+
+.about-me button{
+    background-color: royalblue;
+    color: white;
+    border-radius: 10px;
+    padding: 15px;
+    border: 1px solid royalblue;
+    cursor: pointer;
+    
+}
+
+
+.left-side{
+    text-align: left;
+    padding-bottom: 30px;
+}
+.html-5-box{
+    background-color: rgb(226, 242, 255);
+    float: left;
+    padding: 40px;
+    border-radius: 20px;
+    height: 100px;
+    color: royalblue;
+    margin-left: 40px;
+    border: 1px lightgray solid;
+    box-shadow: 1px 1px 10px lightgray;
+
+}
+
+.css-3-box{
+    background-color: rgb(226, 242, 255);
+    float: left;
+    padding: 40px;
+    border-radius: 20px;
+    height: 100px;
+    color: royalblue;
+    margin-left: 20px;
+    border: 1px lightgray solid;
+    box-shadow: 1px 1px 10px lightgray;
+
+}
+.java-script-box{
+    background-color: rgb(226, 242, 255);
+    float: left;
+    padding: 40px;
+    border-radius: 20px;
+    height: 100px;
+    color: royalblue;
+    margin-left: 20px;
+    border: 1px lightgray solid;
+    box-shadow: 1px 1px 10px lightgray;
+
+}
+
+.react-box{
+    background-color: rgb(226, 242, 255);
+    float: left;
+    padding: 40px;
+    border-radius: 20px;
+    height: 100px;
+    color: royalblue;
+    margin-left: 20px;
+    border: 1px lightgray solid;
+    box-shadow: 1px 1px 10px lightgray;
+
+}
+
+.clear-fix{
+    clear: both;
+}
+
+.black-color{
+    color: black;
+}
+
+
+.box-1{
+    text-align: left;
+    background-color: rgb(226, 242, 255);
+    border-radius: 30px;
+    margin: 20px;
+    border-left: 4px solid royalblue;
+    
+    
+
+}
+.box-1 img{
+   margin-bottom: 75px;
+   margin-left: 10px;
+    width: 100px;
+    border-radius: 5px;
+    border: 2px skyblue solid;
+}
+.move{
+    display: inline-block;
+    padding-left: 20px;
+
+}
+.box-2{
+    text-align: left;
+    background-color:  rgb(226, 242, 255);
+    border-radius: 30px;
+    margin-top: 30px;
+    margin: 20px;
+    border-left: 4px solid royalblue;
+}
+.box-2 img{
+    margin-bottom: 60px;
+    margin-top: 40px;
+   margin-left: 10px;
+    width: 100px;
+    border-radius: 5px;
+    border: 2px skyblue solid;
+}
+
+.contact{
+    background-color:royalblue;
+    color: white;
+    border-radius: 20px;
+    padding-bottom: 30px;
+    padding-left: 30px;
+    
+}
+.special{
+    color: white;
+    padding-top: 20px;
+    padding-left: 20px;
+    padding-bottom: 5px;
+}
+.button-desgin button{
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgb(50, 84, 186);
+    color: white;
+    border: 1px solid rgb(115, 148, 247);
+    cursor: pointer;
+    margin: 10px;
+}
+.copy-right{
+    background-color: rgb(9, 9, 87);
+    padding: 20px;
+    margin-top: 30px;
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+}
+.copy-right a{
+    color:rgb(0, 204, 255);
+}
+
+body{
+    background-color:  rgb(226, 242, 255);
+    font-family:sans-serif ;
+}
+.bold{
+    font-weight: bold;
+}
+
+
+
